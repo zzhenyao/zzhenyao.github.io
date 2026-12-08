@@ -53,7 +53,119 @@
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-</head>
+<style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -140,7 +252,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E9%98%85%E8%AF%BB%E7%AC%94%E8%AE%B0%EF%BC%9APECoP-Parameter-Efficient-Continual-Pretraining-for-Action-Quality-Assessment"><span class="nav-number">1.</span> <span class="nav-text">阅读笔记：PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E5%BC%95%E8%A8%80"><span class="nav-number">1.1.</span> <span class="nav-text">1. 引言</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-1-%E8%83%8C%E6%99%AF"><span class="nav-number">1.1.1.</span> <span class="nav-text">1.1 背景</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#1-2-%E5%88%9B%E6%96%B0%E7%82%B9"><span class="nav-number">1.1.2.</span> <span class="nav-text">1.2 创新点</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-%E7%9B%B8%E5%85%B3%E5%B7%A5%E4%BD%9C"><span class="nav-number">1.2.</span> <span class="nav-text">2. 相关工作</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#2-1-%E5%8A%A8%E4%BD%9C%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95"><span class="nav-number">1.2.1.</span> <span class="nav-text">2.1 动作质量评估方法</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-2-%E5%8F%82%E6%95%B0%E9%AB%98%E6%95%88%E5%AD%A6%E4%B9%A0"><span class="nav-number">1.2.2.</span> <span class="nav-text">2.2 参数高效学习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-3-%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0"><span class="nav-number">1.2.3.</span> <span class="nav-text">2.3 持续学习</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-%E6%96%B9%E6%B3%95"><span class="nav-number">1.3.</span> <span class="nav-text">3. 方法</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#3-1-%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84"><span class="nav-number">1.3.1.</span> <span class="nav-text">3.1 模型架构</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-2-%E5%8F%82%E6%95%B0%E9%AB%98%E6%95%88%E6%A8%A1%E5%9D%97%E8%AE%BE%E8%AE%A1"><span class="nav-number">1.3.2.</span> <span class="nav-text">3.2 参数高效模块设计</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-3-%E6%8C%81%E7%BB%AD%E9%A2%84%E8%AE%AD%E7%BB%83%E7%AD%96%E7%95%A5"><span class="nav-number">1.3.3.</span> <span class="nav-text">3.3 持续预训练策略</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#4-%E5%AE%9E%E9%AA%8C%E4%B8%8E%E5%88%86%E6%9E%90"><span class="nav-number">1.4.</span> <span class="nav-text">4. 实验与分析</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#4-1-%E6%95%B0%E6%8D%AE%E9%9B%86%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E7%BD%AE"><span class="nav-number">1.4.1.</span> <span class="nav-text">4.1 数据集与实验设置</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-2-%E5%AE%9E%E9%AA%8C%E7%BB%93%E6%9E%9C"><span class="nav-number">1.4.2.</span> <span class="nav-text">4.2 实验结果</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-3-%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C"><span class="nav-number">1.4.3.</span> <span class="nav-text">4.3 消融实验</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#5-%E6%80%BB%E7%BB%93%E4%B8%8E%E6%9C%AA%E6%9D%A5%E5%B7%A5%E4%BD%9C"><span class="nav-number">1.5.</span> <span class="nav-text">5. 总结与未来工作</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#5-1-%E8%B4%A1%E7%8C%AE"><span class="nav-number">1.5.1.</span> <span class="nav-text">5.1 贡献</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-2-%E5%B1%80%E9%99%90%E6%80%A7"><span class="nav-number">1.5.2.</span> <span class="nav-text">5.2 局限性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-3-%E6%9C%AA%E6%9D%A5%E6%96%B9%E5%90%91"><span class="nav-number">1.5.3.</span> <span class="nav-text">5.3 未来方向</span></a></li></ol></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">阅读笔记：PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#1-%E5%BC%95%E8%A8%80"><span class="nav-number">1.1.</span> <span class="nav-text">1. 引言</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-1-%E8%83%8C%E6%99%AF"><span class="nav-number">1.1.1.</span> <span class="nav-text">1.1 背景</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#1-2-%E5%88%9B%E6%96%B0%E7%82%B9"><span class="nav-number">1.1.2.</span> <span class="nav-text">1.2 创新点</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#2-%E7%9B%B8%E5%85%B3%E5%B7%A5%E4%BD%9C"><span class="nav-number">1.2.</span> <span class="nav-text">2. 相关工作</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#2-1-%E5%8A%A8%E4%BD%9C%E8%B4%A8%E9%87%8F%E8%AF%84%E4%BC%B0%E6%96%B9%E6%B3%95"><span class="nav-number">1.2.1.</span> <span class="nav-text">2.1 动作质量评估方法</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-2-%E5%8F%82%E6%95%B0%E9%AB%98%E6%95%88%E5%AD%A6%E4%B9%A0"><span class="nav-number">1.2.2.</span> <span class="nav-text">2.2 参数高效学习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-3-%E6%8C%81%E7%BB%AD%E5%AD%A6%E4%B9%A0"><span class="nav-number">1.2.3.</span> <span class="nav-text">2.3 持续学习</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#3-%E6%96%B9%E6%B3%95"><span class="nav-number">1.3.</span> <span class="nav-text">3. 方法</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#3-1-%E6%A8%A1%E5%9E%8B%E6%9E%B6%E6%9E%84"><span class="nav-number">1.3.1.</span> <span class="nav-text">3.1 模型架构</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-2-%E5%8F%82%E6%95%B0%E9%AB%98%E6%95%88%E6%A8%A1%E5%9D%97%E8%AE%BE%E8%AE%A1"><span class="nav-number">1.3.2.</span> <span class="nav-text">3.2 参数高效模块设计</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-3-%E6%8C%81%E7%BB%AD%E9%A2%84%E8%AE%AD%E7%BB%83%E7%AD%96%E7%95%A5"><span class="nav-number">1.3.3.</span> <span class="nav-text">3.3 持续预训练策略</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#4-%E5%AE%9E%E9%AA%8C%E4%B8%8E%E5%88%86%E6%9E%90"><span class="nav-number">1.4.</span> <span class="nav-text">4. 实验与分析</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#4-1-%E6%95%B0%E6%8D%AE%E9%9B%86%E4%B8%8E%E5%AE%9E%E9%AA%8C%E8%AE%BE%E7%BD%AE"><span class="nav-number">1.4.1.</span> <span class="nav-text">4.1 数据集与实验设置</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-2-%E5%AE%9E%E9%AA%8C%E7%BB%93%E6%9E%9C"><span class="nav-number">1.4.2.</span> <span class="nav-text">4.2 实验结果</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-3-%E6%B6%88%E8%9E%8D%E5%AE%9E%E9%AA%8C"><span class="nav-number">1.4.3.</span> <span class="nav-text">4.3 消融实验</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#5-%E6%80%BB%E7%BB%93%E4%B8%8E%E6%9C%AA%E6%9D%A5%E5%B7%A5%E4%BD%9C"><span class="nav-number">1.5.</span> <span class="nav-text">5. 总结与未来工作</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#5-1-%E8%B4%A1%E7%8C%AE"><span class="nav-number">1.5.1.</span> <span class="nav-text">5.1 贡献</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-2-%E5%B1%80%E9%99%90%E6%80%A7"><span class="nav-number">1.5.2.</span> <span class="nav-text">5.2 局限性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-3-%E6%9C%AA%E6%9D%A5%E6%96%B9%E5%90%91"><span class="nav-number">1.5.3.</span> <span class="nav-text">5.3 未来方向</span></a></li></ol></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -155,7 +267,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -166,7 +278,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -264,143 +376,188 @@
     <div class="post-body" itemprop="articleBody">
             <div class="post-description">基于参数预训练的AQA</div>
 	<hr>
-        <h1 id="阅读笔记：PECoP-Parameter-Efficient-Continual-Pretraining-for-Action-Quality-Assessment"><a href="#阅读笔记：PECoP-Parameter-Efficient-Continual-Pretraining-for-Action-Quality-Assessment" class="headerlink" title="阅读笔记：PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment"></a>阅读笔记：<strong>PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment</strong></h1><h2 id="1-引言"><a href="#1-引言" class="headerlink" title="1. 引言"></a>1. 引言</h2><h3 id="1-1-背景"><a href="#1-1-背景" class="headerlink" title="1.1 背景"></a>1.1 背景</h3><ul>
-<li><strong>动作质量评估（AQA）</strong>：<ul>
+        <h1>阅读笔记：<strong>PECoP: Parameter Efficient Continual Pretraining for Action Quality Assessment</strong></h1>
+<h2 id="1-引言">1. 引言</h2>
+<h3 id="1-1-背景">1.1 背景</h3>
+<ul>
+<li><strong>动作质量评估（AQA）</strong>：
+<ul>
 <li>AQA 任务需要评估视频中动作的细节和质量，广泛应用于体育比赛评分、医疗动作评估等领域。</li>
 <li>其与动作分类任务的核心区别在于，AQA 更关注动作细节和流畅性，而不仅仅是类别判断。</li>
 </ul>
 </li>
-<li><strong>现有方法的挑战</strong>：<ul>
-<li><strong>迁移学习局限性</strong>：<ul>
+<li><strong>现有方法的挑战</strong>：
+<ul>
+<li><strong>迁移学习局限性</strong>：
+<ul>
 <li>通常采用基于动作分类模型的迁移学习方法，但预训练任务与目标任务（AQA）之间存在领域差异，导致迁移效果有限。</li>
 </ul>
 </li>
-<li><strong>算力和存储需求</strong>：<ul>
+<li><strong>算力和存储需求</strong>：
+<ul>
 <li>全模型微调对计算资源和存储要求较高，尤其在资源受限的场景中难以部署。</li>
 </ul>
 </li>
 </ul>
 </li>
-<li><strong>研究目标</strong>：<ul>
+<li><strong>研究目标</strong>：
+<ul>
 <li>提出一种<strong>参数高效的持续预训练方法</strong>，在参数量有限的情况下提高迁移性能，适配 AQA 任务。</li>
 </ul>
 </li>
 </ul>
-<h3 id="1-2-创新点"><a href="#1-2-创新点" class="headerlink" title="1.2 创新点"></a>1.2 创新点</h3><ul>
-<li><strong>参数高效性</strong>：<ul>
+<h3 id="1-2-创新点">1.2 创新点</h3>
+<ul>
+<li><strong>参数高效性</strong>：
+<ul>
 <li>通过仅对少量参数进行优化，实现高效的迁移学习。</li>
 </ul>
 </li>
-<li><strong>持续预训练</strong>：<ul>
+<li><strong>持续预训练</strong>：
+<ul>
 <li>提出一种动态策略，将模型的预训练与下游任务训练紧密结合，使模型适应新的领域分布。</li>
 </ul>
 </li>
 </ul>
 <hr>
-<h2 id="2-相关工作"><a href="#2-相关工作" class="headerlink" title="2. 相关工作"></a>2. 相关工作</h2><h3 id="2-1-动作质量评估方法"><a href="#2-1-动作质量评估方法" class="headerlink" title="2.1 动作质量评估方法"></a>2.1 动作质量评估方法</h3><ul>
-<li><strong>传统方法</strong>：<ul>
+<h2 id="2-相关工作">2. 相关工作</h2>
+<h3 id="2-1-动作质量评估方法">2.1 动作质量评估方法</h3>
+<ul>
+<li><strong>传统方法</strong>：
+<ul>
 <li>通常基于手工设计的特征提取器（如 SIFT、HOG），精度较低且不适应多样化场景。</li>
 </ul>
 </li>
-<li><strong>深度学习方法</strong>：<ul>
+<li><strong>深度学习方法</strong>：
+<ul>
 <li>利用 CNN 和 Transformer 模型提取视频特征。</li>
 <li><strong>问题</strong>：大多依赖大规模预训练，且适应 AQA 任务的泛化性能有限。</li>
 </ul>
 </li>
 </ul>
-<h3 id="2-2-参数高效学习"><a href="#2-2-参数高效学习" class="headerlink" title="2.2 参数高效学习"></a>2.2 参数高效学习</h3><ul>
-<li><strong>低秩分解和权重共享</strong>：<ul>
+<h3 id="2-2-参数高效学习">2.2 参数高效学习</h3>
+<ul>
+<li><strong>低秩分解和权重共享</strong>：
+<ul>
 <li>通过分解模型权重矩阵或共享模块参数，减少训练所需的参数量。</li>
 </ul>
 </li>
-<li><strong>提示学习（Prompting）</strong>：<ul>
+<li><strong>提示学习（Prompting）</strong>：
+<ul>
 <li>增加少量的任务提示参数，而非调整整个模型。</li>
 <li>常用于 NLP 任务，在视觉领域的应用较少。</li>
 </ul>
 </li>
 </ul>
-<h3 id="2-3-持续学习"><a href="#2-3-持续学习" class="headerlink" title="2.3 持续学习"></a>2.3 持续学习</h3><ul>
-<li><strong>主要方法</strong>：<ul>
+<h3 id="2-3-持续学习">2.3 持续学习</h3>
+<ul>
+<li><strong>主要方法</strong>：
+<ul>
 <li>基于记忆回放（Memory Replay）和参数正则化。</li>
 </ul>
 </li>
-<li><strong>在迁移学习中的应用</strong>：<ul>
+<li><strong>在迁移学习中的应用</strong>：
+<ul>
 <li>持续学习可缓解领域迁移中的遗忘问题，但需要设计适合 AQA 的策略。</li>
 </ul>
 </li>
 </ul>
 <hr>
-<h2 id="3-方法"><a href="#3-方法" class="headerlink" title="3. 方法"></a>3. 方法</h2><h3 id="3-1-模型架构"><a href="#3-1-模型架构" class="headerlink" title="3.1 模型架构"></a>3.1 模型架构</h3><ul>
-<li><strong>主干网络</strong>：<ul>
+<h2 id="3-方法">3. 方法</h2>
+<h3 id="3-1-模型架构">3.1 模型架构</h3>
+<ul>
+<li><strong>主干网络</strong>：
+<ul>
 <li>选择了轻量化的 Transformer 架构，便于集成额外的参数高效模块。</li>
 </ul>
 </li>
-<li><strong>PECoP 模块</strong>：<ul>
+<li><strong>PECoP 模块</strong>：
+<ul>
 <li>核心组件包括<strong>可学习的参数化模块</strong>，仅对特定层进行调整，减少整体参数开销。</li>
 </ul>
 </li>
 </ul>
-<h3 id="3-2-参数高效模块设计"><a href="#3-2-参数高效模块设计" class="headerlink" title="3.2 参数高效模块设计"></a>3.2 参数高效模块设计</h3><ul>
-<li><strong>动态任务提示</strong>：<ul>
+<h3 id="3-2-参数高效模块设计">3.2 参数高效模块设计</h3>
+<ul>
+<li><strong>动态任务提示</strong>：
+<ul>
 <li>根据输入视频的领域特征，动态调整提示参数，提升迁移性能。</li>
 </ul>
 </li>
-<li><strong>低秩适配（LoRA）</strong>：<ul>
+<li><strong>低秩适配（LoRA）</strong>：
+<ul>
 <li>在模型权重中加入低秩矩阵，以最小的参数变化实现域适配。</li>
 </ul>
 </li>
 </ul>
-<h3 id="3-3-持续预训练策略"><a href="#3-3-持续预训练策略" class="headerlink" title="3.3 持续预训练策略"></a>3.3 持续预训练策略</h3><ul>
-<li><strong>阶段性更新</strong>：<ul>
+<h3 id="3-3-持续预训练策略">3.3 持续预训练策略</h3>
+<ul>
+<li><strong>阶段性更新</strong>：
+<ul>
 <li>持续预训练分为多个阶段，每阶段逐步引入新任务数据以强化模型泛化能力。</li>
 </ul>
 </li>
-<li><strong>正则化与回放</strong>：<ul>
+<li><strong>正则化与回放</strong>：
+<ul>
 <li>采用基于正则化的防遗忘策略，同时对关键样本进行回放，确保模型对旧任务的记忆。</li>
 </ul>
 </li>
 </ul>
 <hr>
-<h2 id="4-实验与分析"><a href="#4-实验与分析" class="headerlink" title="4. 实验与分析"></a>4. 实验与分析</h2><h3 id="4-1-数据集与实验设置"><a href="#4-1-数据集与实验设置" class="headerlink" title="4.1 数据集与实验设置"></a>4.1 数据集与实验设置</h3><ul>
-<li><strong>数据集</strong>：<ul>
+<h2 id="4-实验与分析">4. 实验与分析</h2>
+<h3 id="4-1-数据集与实验设置">4.1 数据集与实验设置</h3>
+<ul>
+<li><strong>数据集</strong>：
+<ul>
 <li>在公开的 AQA 数据集上验证模型，包括 MTL-AQA 和 FineGym。</li>
 </ul>
 </li>
-<li><strong>实验设置</strong>：<ul>
+<li><strong>实验设置</strong>：
+<ul>
 <li>与全模型微调方法进行对比，重点考察 PECoP 的参数效率和迁移性能。</li>
 </ul>
 </li>
 </ul>
-<h3 id="4-2-实验结果"><a href="#4-2-实验结果" class="headerlink" title="4.2 实验结果"></a>4.2 实验结果</h3><ul>
-<li><strong>性能比较</strong>：<ul>
+<h3 id="4-2-实验结果">4.2 实验结果</h3>
+<ul>
+<li><strong>性能比较</strong>：
+<ul>
 <li>在多个数据集上，PECoP 的性能优于全模型微调和其他参数高效方法。</li>
 </ul>
 </li>
-<li><strong>参数效率</strong>：<ul>
+<li><strong>参数效率</strong>：
+<ul>
 <li>相较全模型微调，参数量减少了 90%以上，同时保持了竞争力性能。</li>
 </ul>
 </li>
 </ul>
-<h3 id="4-3-消融实验"><a href="#4-3-消融实验" class="headerlink" title="4.3 消融实验"></a>4.3 消融实验</h3><ul>
-<li><strong>提示学习与低秩适配的效果</strong>：<ul>
+<h3 id="4-3-消融实验">4.3 消融实验</h3>
+<ul>
+<li><strong>提示学习与低秩适配的效果</strong>：
+<ul>
 <li>动态提示和低秩适配模块的结合显著提升了模型的泛化能力。</li>
 </ul>
 </li>
-<li><strong>持续预训练策略的影响</strong>：<ul>
+<li><strong>持续预训练策略的影响</strong>：
+<ul>
 <li>持续引入新任务数据能有效缓解领域迁移中的遗忘问题。</li>
 </ul>
 </li>
 </ul>
 <hr>
-<h2 id="5-总结与未来工作"><a href="#5-总结与未来工作" class="headerlink" title="5. 总结与未来工作"></a>5. 总结与未来工作</h2><h3 id="5-1-贡献"><a href="#5-1-贡献" class="headerlink" title="5.1 贡献"></a>5.1 贡献</h3><ul>
+<h2 id="5-总结与未来工作">5. 总结与未来工作</h2>
+<h3 id="5-1-贡献">5.1 贡献</h3>
+<ul>
 <li>提出了针对 AQA 任务的参数高效持续预训练框架 PECoP。</li>
 <li>通过动态提示和低秩适配模块，实现了迁移性能与参数效率的平衡。</li>
 </ul>
-<h3 id="5-2-局限性"><a href="#5-2-局限性" class="headerlink" title="5.2 局限性"></a>5.2 局限性</h3><ul>
+<h3 id="5-2-局限性">5.2 局限性</h3>
+<ul>
 <li>持续预训练的收敛速度较慢，需进一步优化。</li>
 <li>模型在复杂动作场景中的表现还有提升空间。</li>
 </ul>
-<h3 id="5-3-未来方向"><a href="#5-3-未来方向" class="headerlink" title="5.3 未来方向"></a>5.3 未来方向</h3><ul>
+<h3 id="5-3-未来方向">5.3 未来方向</h3>
+<ul>
 <li>探索更轻量化的提示机制。</li>
 <li>将 PECoP 扩展至其他领域任务（如医学图像分析、行为识别）。</li>
 </ul>

@@ -68,7 +68,119 @@
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-</head>
+<style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -155,7 +267,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%B3%BB%E5%88%97"><span class="nav-number">1.</span> <span class="nav-text">系列</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#07-%E9%93%BE%E5%BC%8F%E6%B3%95%E5%88%99%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%B1%82%E5%AF%BC"><span class="nav-number">2.</span> <span class="nav-text">07-链式法则与自动求导</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%90%91%E9%87%8F%E9%93%BE%E5%BC%8F%E6%B3%95%E5%88%99"><span class="nav-number">2.1.</span> <span class="nav-text">1. 向量链式法则</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E8%87%AA%E5%8A%A8%E6%B1%82%E5%AF%BC"><span class="nav-number">2.2.</span> <span class="nav-text">2. 自动求导</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E4%BB%A3%E7%A0%81%E9%83%A8%E5%88%86"><span class="nav-number">2.3.</span> <span class="nav-text">3. 代码部分</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-%E8%87%AA%E5%8A%A8%E6%B1%82%E5%AF%BC-Q-amp-A"><span class="nav-number">2.4.</span> <span class="nav-text">4. 自动求导 Q&amp;A</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-%E7%BB%83%E4%B9%A0"><span class="nav-number">2.5.</span> <span class="nav-text">5. 练习</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%B3%BB%E5%88%97"><span class="nav-number">1.</span> <span class="nav-text">系列</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#07-%E9%93%BE%E5%BC%8F%E6%B3%95%E5%88%99%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%B1%82%E5%AF%BC"><span class="nav-number">2.</span> <span class="nav-text">07-链式法则与自动求导</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-%E5%90%91%E9%87%8F%E9%93%BE%E5%BC%8F%E6%B3%95%E5%88%99"><span class="nav-number">2.1.</span> <span class="nav-text">1. 向量链式法则</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-%E8%87%AA%E5%8A%A8%E6%B1%82%E5%AF%BC"><span class="nav-number">2.2.</span> <span class="nav-text">2. 自动求导</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-%E4%BB%A3%E7%A0%81%E9%83%A8%E5%88%86"><span class="nav-number">2.3.</span> <span class="nav-text">3. 代码部分</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#4-%E8%87%AA%E5%8A%A8%E6%B1%82%E5%AF%BC-Q-A"><span class="nav-number">2.4.</span> <span class="nav-text">4. 自动求导 Q&amp;A</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#5-%E7%BB%83%E4%B9%A0"><span class="nav-number">2.5.</span> <span class="nav-text">5. 练习</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -170,7 +282,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -181,7 +293,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -289,16 +401,24 @@
 <ul>
 <li>24.04.24：初稿</li>
 </ul>
-<h2 id="系列"><a href="#系列" class="headerlink" title="系列"></a>系列</h2><ul>
-<li><a href="/2024/04/24/12-18-34/" title="动手学深度学习笔记汇总">动手学深度学习笔记汇总</a>
+<h2 id="系列">系列</h2>
+<ul>
+<li>
+<a href="/2024/04/24/12-18-34/" title="动手学深度学习笔记汇总">动手学深度学习笔记汇总</a>
 </li>
 </ul>
-<h2 id="07-链式法则与自动求导"><a href="#07-链式法则与自动求导" class="headerlink" title="07-链式法则与自动求导"></a>07-链式法则与自动求导</h2><h3 id="1-向量链式法则"><a href="#1-向量链式法则" class="headerlink" title="1. 向量链式法则"></a>1. 向量链式法则</h3><ul>
-<li><h4 id="1-1-标量链式法则"><a href="#1-1-标量链式法则" class="headerlink" title="1.1 标量链式法则"></a>1.1 标量链式法则</h4></li>
+<h2 id="07-链式法则与自动求导">07-链式法则与自动求导</h2>
+<h3 id="1-向量链式法则">1. 向量链式法则</h3>
+<ul>
+<li>
+<h4 id="1-1-标量链式法则">1.1 标量链式法则</h4>
+</li>
 </ul>
 <img src="/2024/04/23/11-01-07/image-01.png" class>
 <ul>
-<li><h4 id="1-2-拓展到向量"><a href="#1-2-拓展到向量" class="headerlink" title="1.2 拓展到向量"></a>1.2 拓展到向量</h4><blockquote>
+<li>
+<h4 id="1-2-拓展到向量">1.2 拓展到向量</h4>
+<blockquote>
 <p>需要注意维数的变化</p>
 <p>下图三种情况分别对应：</p>
 <ol>
@@ -311,12 +431,16 @@
 </ul>
 <img src="/2024/04/23/11-01-07/image-02.png" class>
 <hr>
-<h5 id="例1（标量对向量求导）"><a href="#例1（标量对向量求导）" class="headerlink" title="例1（标量对向量求导）"></a>例1（标量对向量求导）</h5><blockquote>
+<h5 id="例1（标量对向量求导）">例1（标量对向量求导）</h5>
+<blockquote>
 <p>这里应该是用分子布局，所以是X转置</p>
 </blockquote>
-<p>​                                 <img src="/2024/04/23/11-01-07/image-03.png" class>   </p>
-<h5 id="例2（涉及到矩阵的情况）"><a href="#例2（涉及到矩阵的情况）" class="headerlink" title="例2（涉及到矩阵的情况）"></a>例2（涉及到矩阵的情况）</h5><blockquote>
-<p>X是mxn的矩阵,w为n维向量，y为m维向量；<br>z对Xw-y做L2 norm,为标量；<br>过程与例一大体一致；</p>
+<p>​                                 <img src="/2024/04/23/11-01-07/image-03.png" class></p>
+<h5 id="例2（涉及到矩阵的情况）">例2（涉及到矩阵的情况）</h5>
+<blockquote>
+<p>X是mxn的矩阵,w为n维向量，y为m维向量；
+z对Xw-y做L2 norm,为标量；
+过程与例一大体一致；</p>
 </blockquote>
 <p>​                                   <img src="/2024/04/23/11-01-07/image-04.png" class></p>
 <hr>
@@ -324,57 +448,72 @@
 <p>由于在神经网络动辄几百层，手动进行链式求导是很困难的，因此我们需要借助自动求导</p>
 </blockquote>
 <hr>
-<h3 id="2-自动求导"><a href="#2-自动求导" class="headerlink" title="2. 自动求导"></a>2. 自动求导</h3><ul>
-<li><p>含义：计算一个函数在指定值上的导数</p>
-</li>
-<li><p>自动求导有别于</p>
+<h3 id="2-自动求导">2. 自动求导</h3>
 <ul>
-<li><p>符号求导</p>
+<li>
+<p>含义：计算一个函数在指定值上的导数</p>
+</li>
+<li>
+<p>自动求导有别于</p>
+<ul>
+<li>
+<p>符号求导</p>
 <img src="/2024/04/23/11-01-07/image-05.png" class>
 </li>
-<li><p>数值求导</p>
+<li>
+<p>数值求导</p>
 <img src="/2024/04/23/11-01-07/image-06.png" class>
 </li>
 </ul>
 </li>
 </ul>
 <p>为了更好地理解自动求导，下面引入计算图的概念</p>
-<h4 id="2-1-计算图"><a href="#2-1-计算图" class="headerlink" title="2.1 计算图"></a>2.1 计算图</h4><ul>
-<li><p>将代码分解成操作子</p>
+<h4 id="2-1-计算图">2.1 计算图</h4>
+<ul>
+<li>
+<p>将代码分解成操作子</p>
 </li>
-<li><p>将计算表示成一个<strong>无环图</strong></p>
+<li>
+<p>将计算表示成一个<strong>无环图</strong></p>
 <blockquote>
 <p>下图自底向上其实就类似于链式求导过程</p>
 </blockquote>
 </li>
 </ul>
 <img src="/2024/04/23/11-01-07/image-07.png" class>
-<p>​     </p>
+<p>​</p>
 <ul>
-<li><p>计算图有两种构造方式<br>计算与上图无关</p>
+<li>
+<p>计算图有两种构造方式
+计算与上图无关</p>
 <ul>
-<li><p>显示构造</p>
+<li>
+<p>显示构造</p>
 <blockquote>
 <p>可以理解为先定义公式再代值</p>
 <p>Tensorflow/Theano/MXNet</p>
 </blockquote>
 <img src="/2024/04/23/11-01-07/image-08.png" class>
 </li>
-<li><p>隐式构造</p>
+<li>
+<p>隐式构造</p>
 <blockquote>
 <p>系统将所有的计算记录下来</p>
 <p>Pytorch/MXNet</p>
 </blockquote>
-<img src="/2024/04/23/11-01-07/image-09.png" class>
 </li>
 </ul>
+ <img src="/2024/04/23/11-01-07/image-09.png" class>
 </li>
 </ul>
-<h4 id="2-2-自动求导的两种模式"><a href="#2-2-自动求导的两种模式" class="headerlink" title="2.2 自动求导的两种模式"></a>2.2 自动求导的两种模式</h4><ul>
-<li><p>正向累积</p>
+<h4 id="2-2-自动求导的两种模式">2.2 自动求导的两种模式</h4>
+<ul>
+<li>
+<p>正向累积</p>
  <img src="/2024/04/23/11-01-07/image-10.png" class>
 </li>
-<li><p>反向累积（反向传递back propagation）</p>
+<li>
+<p>反向累积（反向传递back propagation）</p>
 <img src="/2024/04/23/11-01-07/image-11.png" class>
 </li>
 </ul>
@@ -385,20 +524,25 @@
 <p>反向累积的反向过程：自顶向下，可以去除不需要的枝（图中的x应为w）</p>
 <img src="/2024/04/23/11-01-07/image-13.png" class>
 </blockquote>
-<h4 id="2-3-复杂度比较"><a href="#2-3-复杂度比较" class="headerlink" title="2.3 复杂度比较"></a>2.3 复杂度比较</h4><ul>
-<li><p>反向累积</p>
+<h4 id="2-3-复杂度比较">2.3 复杂度比较</h4>
 <ul>
-<li>时间复杂度：O(n),n是操作子数<ul>
+<li>
+<p>反向累积</p>
+<ul>
+<li>时间复杂度：O(n),n是操作子数
+<ul>
 <li>通常正向和反向的代价类似</li>
 </ul>
 </li>
-<li>空间复杂度：O(n)<ul>
+<li>空间复杂度：O(n)
+<ul>
 <li>存储正向过程所有的中间结果</li>
 </ul>
 </li>
 </ul>
 </li>
-<li><p>正向累积</p>
+<li>
+<p>正向累积</p>
 <blockquote>
 <p>每次计算一个变量的梯度时都需要将所有节点扫一遍</p>
 </blockquote>
@@ -409,30 +553,40 @@
 </li>
 </ul>
 <hr>
-<h3 id="3-代码部分"><a href="#3-代码部分" class="headerlink" title="3. 代码部分"></a>3. 代码部分</h3><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment">#对y = x.Tx关于列向量x求导</span></span><br><span class="line"><span class="keyword">import</span> torch</span><br><span class="line"></span><br><span class="line">x = torch.arange(<span class="number">4.0</span>)</span><br><span class="line">x</span><br></pre></td></tr></table></figure>
+<h3 id="3-代码部分">3. 代码部分</h3>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment">#对y = x.Tx关于列向量x求导</span></span><br><span class="line"><span class="keyword">import</span> torch</span><br><span class="line"></span><br><span class="line">x = torch.arange(<span class="number">4.0</span>)</span><br><span class="line">x</span><br></pre></td></tr></table></figure>
 <pre><code>tensor([0., 1., 2., 3.])
-</code></pre><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment">#存储梯度</span></span><br><span class="line">x.requires_grad_(<span class="literal">True</span>)<span class="comment">#等价于x = torch.arange(4.0,requires_grad=True)</span></span><br><span class="line">x.grad<span class="comment">#默认值是None</span></span><br></pre></td></tr></table></figure>
+</code></pre>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment">#存储梯度</span></span><br><span class="line">x.requires_grad_(<span class="literal">True</span>)<span class="comment">#等价于x = torch.arange(4.0,requires_grad=True)</span></span><br><span class="line">x.grad<span class="comment">#默认值是None</span></span><br></pre></td></tr></table></figure>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">y = torch.dot(x,x)</span><br><span class="line">y</span><br><span class="line"><span class="comment">#PyTorch隐式地构造计算图，grad_fn用于记录梯度计算</span></span><br></pre></td></tr></table></figure>
 <pre><code>tensor(14., grad_fn=&lt;DotBackward0&gt;)
-</code></pre><p><strong>通过调用反向传播函数来自动计算y关于x每个分量的梯度</strong></p>
+</code></pre>
+<p><strong>通过调用反向传播函数来自动计算y关于x每个分量的梯度</strong></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line">y.backward()</span><br><span class="line">x.grad</span><br></pre></td></tr></table></figure>
 <pre><code>tensor([0., 2., 4., 6.])
-</code></pre><figure class="highlight python"><table><tr><td class="code"><pre><span class="line">x.grad==<span class="number">2</span>*x<span class="comment">#验证</span></span><br></pre></td></tr></table></figure>
+</code></pre>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line">x.grad==<span class="number">2</span>*x<span class="comment">#验证</span></span><br></pre></td></tr></table></figure>
 <pre><code>tensor([True, True, True, True])
-</code></pre><figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment"># 在默认情况下，PyTorch会累积梯度，我们需要清除之前的值</span></span><br><span class="line">x.grad.zero_()<span class="comment">#如果没有这一步结果就会加累上之前的梯度值，变为[1,5,9,13]</span></span><br><span class="line">y = x.<span class="built_in">sum</span>()</span><br><span class="line">y.backward()</span><br><span class="line">x.grad</span><br></pre></td></tr></table></figure>
+</code></pre>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment"># 在默认情况下，PyTorch会累积梯度，我们需要清除之前的值</span></span><br><span class="line">x.grad.zero_()<span class="comment">#如果没有这一步结果就会加累上之前的梯度值，变为[1,5,9,13]</span></span><br><span class="line">y = x.<span class="built_in">sum</span>()</span><br><span class="line">y.backward()</span><br><span class="line">x.grad</span><br></pre></td></tr></table></figure>
 <pre><code>tensor([1., 1., 1., 1.])
-</code></pre><figure class="highlight python"><table><tr><td class="code"><pre><span class="line">x.grad.zero_()</span><br><span class="line">y=x*x<span class="comment">#哈达玛积，对应元素相乘</span></span><br><span class="line"></span><br><span class="line"><span class="comment">#在深度学习中我们一般不计算微分矩阵</span></span><br><span class="line"><span class="comment">#而是计算批量中每个样本单独计算的偏导数之和</span></span><br><span class="line"></span><br><span class="line">y.<span class="built_in">sum</span>().backward()<span class="comment">#等价于y.backword(torch.ones(len(x)))</span></span><br><span class="line">x.grad</span><br></pre></td></tr></table></figure>
+</code></pre>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line">x.grad.zero_()</span><br><span class="line">y=x*x<span class="comment">#哈达玛积，对应元素相乘</span></span><br><span class="line"></span><br><span class="line"><span class="comment">#在深度学习中我们一般不计算微分矩阵</span></span><br><span class="line"><span class="comment">#而是计算批量中每个样本单独计算的偏导数之和</span></span><br><span class="line"></span><br><span class="line">y.<span class="built_in">sum</span>().backward()<span class="comment">#等价于y.backword(torch.ones(len(x)))</span></span><br><span class="line">x.grad</span><br></pre></td></tr></table></figure>
 <pre><code>tensor([0., 2., 4., 6.])
-</code></pre><p><strong>将某些计算移动到记录的计算图之外</strong></p>
+</code></pre>
+<p><strong>将某些计算移动到记录的计算图之外</strong></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="comment"># 后可用于用于将神经网络的一些参数固定住</span></span><br><span class="line">x.grad.zero_()</span><br><span class="line">y = x*x</span><br><span class="line">u = y.detach()<span class="comment">#把y当作常数</span></span><br><span class="line">z = u*x</span><br><span class="line"></span><br><span class="line">z.<span class="built_in">sum</span>().backward()</span><br><span class="line">x.grad == u</span><br></pre></td></tr></table></figure>
 <pre><code>tensor([True, True, True, True])
-</code></pre><figure class="highlight python"><table><tr><td class="code"><pre><span class="line">x.grad.zero_()</span><br><span class="line">y.<span class="built_in">sum</span>().backward()</span><br><span class="line">x.grad == <span class="number">2</span>*x</span><br></pre></td></tr></table></figure>
+</code></pre>
+<figure class="highlight python"><table><tr><td class="code"><pre><span class="line">x.grad.zero_()</span><br><span class="line">y.<span class="built_in">sum</span>().backward()</span><br><span class="line">x.grad == <span class="number">2</span>*x</span><br></pre></td></tr></table></figure>
 <pre><code>tensor([True, True, True, True])
-</code></pre><p><strong>即使构建函数的计算图需要用过Python控制流，仍然可以计算得到的变量的梯度</strong></p>
+</code></pre>
+<p><strong>即使构建函数的计算图需要用过Python控制流，仍然可以计算得到的变量的梯度</strong></p>
 <p><strong>这也是隐式构造的优势，因为它会存储梯度计算的计算图，再次计算时执行反向过程就可以</strong></p>
 <figure class="highlight python"><table><tr><td class="code"><pre><span class="line"><span class="keyword">def</span> <span class="title function_">f</span>(<span class="params">a</span>):</span><br><span class="line">    b = a * <span class="number">2</span></span><br><span class="line">    <span class="keyword">while</span> b.norm()&lt;<span class="number">1000</span>:</span><br><span class="line">        b = b * <span class="number">2</span></span><br><span class="line">    <span class="keyword">if</span> b.<span class="built_in">sum</span>() &gt; <span class="number">0</span>:</span><br><span class="line">        c = b</span><br><span class="line">    <span class="keyword">else</span>:</span><br><span class="line">        c = <span class="number">100</span> * b</span><br><span class="line">    <span class="keyword">return</span> c</span><br><span class="line"></span><br><span class="line">a = torch.randn(size=(),requires_grad=<span class="literal">True</span>)</span><br><span class="line">d = f(a)</span><br><span class="line">d.backward()</span><br><span class="line"></span><br><span class="line">a.grad == d / a</span><br></pre></td></tr></table></figure>
 <hr>
-<h3 id="4-自动求导-Q-amp-A"><a href="#4-自动求导-Q-amp-A" class="headerlink" title="4. 自动求导 Q&amp;A"></a>4. 自动求导 Q&amp;A</h3><p><strong><code>Q1：ppt上隐式构造和显式构造看起来为啥差不多？</code></strong></p>
+<h3 id="4-自动求导-Q-A">4. 自动求导 Q&amp;A</h3>
+<p><strong><code>Q1：ppt上隐式构造和显式构造看起来为啥差不多？</code></strong></p>
 <blockquote>
 <p>显式和隐式的差别其实就是数学上求梯度和python求梯度计算上的差别，不用深究</p>
 <p>显式构造就是我们数学上正常求导数的求法，先把所有求导的表达式选出来再代值</p>
@@ -457,7 +611,8 @@
 <blockquote>
 <p>可以</p>
 </blockquote>
-<h3 id="5-练习"><a href="#5-练习" class="headerlink" title="5. 练习"></a>5. 练习</h3><p><strong>1.为什么计算二阶导数比一阶导数的开销要更大？</strong></p>
+<h3 id="5-练习">5. 练习</h3>
+<p><strong>1.为什么计算二阶导数比一阶导数的开销要更大？</strong></p>
 <p>二阶导数是在一阶导数的基础上进行的，开销自然更大</p>
 <p><strong>2.在运行反向传播函数之后，立即再次运行它，看看会发生什么。</strong></p>
 <p>“RuntimeError: Trying to backward through the graph a second time (or directly access saved tensors after they have already been freed). Saved intermediate values of the graph are freed when you call .backward() or autograd.grad(). Specify retain_graph=True if you need to backward through the graph a second time or if you need to access saved tensors after calling backward.”</p>
@@ -480,7 +635,7 @@
 <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">tensor(-3311.5398)</span><br></pre></td></tr></table></figure>
 <p><strong>5.使f(x)=sin(x)，绘制f(x)和df(x)/dx的图像，其中后者不使用f’(x)=\cos(x)。</strong></p>
 <p>In [66]:</p>
-<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">import matplotlib.pyplot as plt</span><br><span class="line">x = torch.arange(-20,20,0.1,requires_grad=True,dtype=torch.float32)</span><br><span class="line">y = torch.sin(x)</span><br><span class="line">y.sum().backward()</span><br><span class="line">plt.plot(x.detach(),y.detach(),label=&#x27;y=sinx&#x27;)</span><br><span class="line">plt.plot(x.detach(),x.grad,label=&#x27;dy/dx&#x27;)</span><br><span class="line">plt.legend(loc=&#x27;lower right&#x27;)</span><br></pre></td></tr></table></figure>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">import matplotlib.pyplot as plt</span><br><span class="line">x = torch.arange(-20,20,0.1,requires_grad=True,dtype=torch.float32)</span><br><span class="line">y = torch.sin(x)</span><br><span class="line">y.sum().backward()</span><br><span class="line">plt.plot(x.detach(),y.detach(),label='y=sinx')</span><br><span class="line">plt.plot(x.detach(),x.grad,label='dy/dx')</span><br><span class="line">plt.legend(loc='lower right')</span><br></pre></td></tr></table></figure>
 <p>Out[66]:</p>
 <figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">&lt;matplotlib.legend.Legend at 0x1d627d00280&gt;</span><br></pre></td></tr></table></figure>
 <img src="/2024/04/23/11-01-07/image-14.png" class>

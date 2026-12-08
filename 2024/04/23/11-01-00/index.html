@@ -53,7 +53,119 @@
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-</head>
+<style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -155,7 +267,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -166,7 +278,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -274,47 +386,58 @@
 <ul>
 <li>24.04.24：初稿</li>
 </ul>
-<h2 id="系列"><a href="#系列" class="headerlink" title="系列"></a>系列</h2><ul>
-<li><a href="/2024/04/24/12-18-34/" title="动手学深度学习笔记汇总">动手学深度学习笔记汇总</a>
+<h2 id="系列">系列</h2>
+<ul>
+<li>
+<a href="/2024/04/24/12-18-34/" title="动手学深度学习笔记汇总">动手学深度学习笔记汇总</a>
 </li>
 </ul>
-<h2 id="00-预告"><a href="#00-预告" class="headerlink" title="00-预告"></a>00-预告</h2><h3 id="1-学习深度学习关键是动手"><a href="#1-学习深度学习关键是动手" class="headerlink" title="1. 学习深度学习关键是动手"></a>1. 学习深度学习关键是动手</h3><ul>
+<h2 id="00-预告">00-预告</h2>
+<h3 id="1-学习深度学习关键是动手">1. 学习深度学习关键是动手</h3>
+<ul>
 <li>深度学习是人工智能最热的领域</li>
 <li>核心是神经网络</li>
 <li>神经网络是一门语言</li>
-<li><p>应该像学习Python/C++一样学习深度学习</p>
-<h3 id="2-参考书目《动手学深度学习》"><a href="#2-参考书目《动手学深度学习》" class="headerlink" title="2. 参考书目《动手学深度学习》"></a>2. 参考书目《动手学深度学习》</h3></li>
-<li><p>是一本深度学习的教科书</p>
+<li>应该像学习Python/C++一样学习深度学习</li>
+</ul>
+<h3 id="2-参考书目《动手学深度学习》">2. 参考书目《动手学深度学习》</h3>
 <ul>
-<li><p>覆盖90年代至今的重要模型</p>
+<li>
+<p>是一本深度学习的教科书</p>
+<ul>
+<li>覆盖90年代至今的重要模型</li>
+</ul>
 </li>
-<li><p>每一章是一个Jupyter记事本</p>
+<li>
+<p>每一章是一个Jupyter记事本</p>
 <ul>
 <li>提供所有模型的完整实现</li>
 <li>在真实数据上运行</li>
 </ul>
 </li>
-<li><p><strong>原书链接</strong>：<a target="_blank" rel="noopener" href="https://zh.d2l.ai/">动手学深度学习(原书中文版)</a></p>
+<li>
+<p><strong>原书链接</strong>：<a target="_blank" rel="noopener" href="https://zh.d2l.ai/">动手学深度学习(原书中文版)</a></p>
 </li>
-<li><p><strong>项目链接</strong>：<a target="_blank" rel="noopener" href="https://github.com/d2l-ai/d2l-zh">Github项目</a></p>
+<li>
+<p><strong>项目链接</strong>：<a target="_blank" rel="noopener" href="https://github.com/d2l-ai/d2l-zh">Github项目</a></p>
+</li>
+<li>
+<p>英文版：2019年推出
+重写了所有章节</p>
+<ul>
+<li>加入50%新内容(如Transformer)
+Numpy/MXNet, Pytorch和TensorFlow2.0的代码实现</li>
+</ul>
+</li>
+<li>
+<p>课程对应网站：<a target="_blank" rel="noopener" href="https://courses.d2l.ai/zh-v2/">课程主页</a>(包含原视频<strong>课件</strong>等资源)</p>
+</li>
+<li>
+<p>b站<strong>视频</strong>网站：<a target="_blank" rel="noopener" href="https://space.bilibili.com/1567748478/channel/seriesdetail?sid=358497">视频合集</a></p>
 </li>
 </ul>
-</li>
-</ul>
+<h3 id="3-总结">3.总结</h3>
 <ul>
-<li><p>英文版：2019年推出<br>重写了所有章节</p>
-<ul>
-<li>加入50%新内容(如Transformer)<br>Numpy/MXNet, Pytorch和TensorFlow2.0的代码实现</li>
-</ul>
-</li>
-</ul>
-<ul>
-<li>课程对应网站：<a target="_blank" rel="noopener" href="https://courses.d2l.ai/zh-v2/">课程主页</a>(包含原视频<strong>课件</strong>等资源)</li>
-</ul>
-<ul>
-<li>b站<strong>视频</strong>网站：<a target="_blank" rel="noopener" href="https://space.bilibili.com/1567748478/channel/seriesdetail?sid=358497">视频合集</a></li>
-</ul>
-<h3 id="3-总结"><a href="#3-总结" class="headerlink" title="3.总结"></a>3.总结</h3><ul>
 <li>如何学习深度学习——动手跑代码</li>
 <li>课程资源：书籍、视频、课件等</li>
 </ul>

@@ -53,7 +53,119 @@
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
-</head>
+<style>mjx-container[jax="SVG"] {
+  direction: ltr;
+}
+
+mjx-container[jax="SVG"] > svg {
+  overflow: visible;
+}
+
+mjx-container[jax="SVG"][display="true"] {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+}
+
+mjx-container[jax="SVG"][justify="left"] {
+  text-align: left;
+}
+
+mjx-container[jax="SVG"][justify="right"] {
+  text-align: right;
+}
+
+g[data-mml-node="merror"] > g {
+  fill: red;
+  stroke: red;
+}
+
+g[data-mml-node="merror"] > rect[data-background] {
+  fill: yellow;
+  stroke: none;
+}
+
+g[data-mml-node="mtable"] > line[data-line] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > rect[data-frame] {
+  stroke-width: 70px;
+  fill: none;
+}
+
+g[data-mml-node="mtable"] > .mjx-dashed {
+  stroke-dasharray: 140;
+}
+
+g[data-mml-node="mtable"] > .mjx-dotted {
+  stroke-linecap: round;
+  stroke-dasharray: 0,140;
+}
+
+g[data-mml-node="mtable"] > svg {
+  overflow: visible;
+}
+
+[jax="SVG"] mjx-tool {
+  display: inline-block;
+  position: relative;
+  width: 0;
+  height: 0;
+}
+
+[jax="SVG"] mjx-tool > mjx-tip {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+mjx-tool > mjx-tip {
+  display: inline-block;
+  padding: .2em;
+  border: 1px solid #888;
+  font-size: 70%;
+  background-color: #F8F8F8;
+  color: black;
+  box-shadow: 2px 2px 5px #AAAAAA;
+}
+
+g[data-mml-node="maction"][data-toggle] {
+  cursor: pointer;
+}
+
+mjx-status {
+  display: block;
+  position: fixed;
+  left: 1em;
+  bottom: 1em;
+  min-width: 25%;
+  padding: .2em .4em;
+  border: 1px solid #888;
+  font-size: 90%;
+  background-color: #F8F8F8;
+  color: black;
+}
+
+foreignObject[data-mjx-xml] {
+  font-family: initial;
+  line-height: normal;
+  overflow: visible;
+}
+
+.MathJax path {
+  stroke-width: 3;
+}
+
+mjx-container[display="true"] {
+  overflow: auto hidden;
+}
+
+mjx-container[display="true"] + br {
+  display: none;
+}
+</style></head>
 
 <body itemscope itemtype="http://schema.org/WebPage" class="use-motion">
   <div class="headband"></div>
@@ -155,7 +267,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -166,7 +278,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -274,26 +386,34 @@
 <ul>
 <li>24.04.24：初稿</li>
 </ul>
-<h2 id="系列"><a href="#系列" class="headerlink" title="系列"></a>系列</h2><ul>
-<li><a href="/2024/04/24/12-18-34/" title="动手学深度学习笔记汇总">动手学深度学习笔记汇总</a>
+<h2 id="系列">系列</h2>
+<ul>
+<li>
+<a href="/2024/04/24/12-18-34/" title="动手学深度学习笔记汇总">动手学深度学习笔记汇总</a>
 </li>
 </ul>
-<h2 id="01-课程安排"><a href="#01-课程安排" class="headerlink" title="01-课程安排"></a>01-课程安排</h2><h3 id="1-课程目标"><a href="#1-课程目标" class="headerlink" title="1. 课程目标"></a>1. 课程目标</h3><ul>
-<li>介绍深度学习经典和最新模型<ul>
+<h2 id="01-课程安排">01-课程安排</h2>
+<h3 id="1-课程目标">1. 课程目标</h3>
+<ul>
+<li>介绍深度学习经典和最新模型
+<ul>
 <li>LeNet, ResNet, LSTM, BERT, …</li>
 </ul>
 </li>
-<li>机器学习基础<ul>
+<li>机器学习基础
+<ul>
 <li>损失函数、目标函数、过拟合、优化</li>
 </ul>
 </li>
-<li>实践<ul>
+<li>实践
+<ul>
 <li>使用Pytorch实现介绍的知识点</li>
 <li>在真实数据上体验算法效果</li>
 </ul>
 </li>
 </ul>
-<h3 id="2-内容"><a href="#2-内容" class="headerlink" title="2. 内容"></a>2. 内容</h3><blockquote>
+<h3 id="2-内容">2. 内容</h3>
+<blockquote>
 <p>深度学习基础：线性神经网络，多层感知机</p>
 <p>卷积神经网络：LeNet, AlexNet, VGG, Inception, ResNet</p>
 <p>循环神经网络：RNN，GRU，LSTM，seq2seq</p>
@@ -303,24 +423,28 @@
 <p>计算机视觉：目标检测，语义分割</p>
 <p>自然语言处理：词嵌入，BERT</p>
 </blockquote>
-<h3 id="3-学到什么"><a href="#3-学到什么" class="headerlink" title="3. 学到什么"></a>3. 学到什么</h3><ul>
+<h3 id="3-学到什么">3. 学到什么</h3>
+<ul>
 <li>What：深度学习有哪些技术，以及哪些技术可以帮你解决问题</li>
 <li>How：如何实现（产品 or paper）和调参（精度or速度）</li>
 <li>Why：背后的原因（直觉、数学）</li>
 </ul>
-<h3 id="4-基本要求"><a href="#4-基本要求" class="headerlink" title="4. 基本要求"></a>4. 基本要求</h3><ul>
+<h3 id="4-基本要求">4. 基本要求</h3>
+<ul>
 <li><strong>AI相关从业人员</strong>（产品经理等）：掌握What，知道名词，能干什么</li>
 <li><strong>数据科学家、工程师</strong>：掌握What、How，手要快，能出活</li>
 <li><strong>研究员、学生</strong>：掌握What、How、Why，除了知道有什么和怎么做，还要知道为什么，思考背后的原因，做出新的突破</li>
 </ul>
-<h3 id="5-课程资源"><a href="#5-课程资源" class="headerlink" title="5. 课程资源"></a>5. 课程资源</h3><ul>
+<h3 id="5-课程资源">5. 课程资源</h3>
+<ul>
 <li>课程主页：<a target="_blank" rel="noopener" href="https://courses.d2l.ai/zh-v2/">https://courses.d2l.ai/zh-v2/</a></li>
 <li>教材：<a target="_blank" rel="noopener" href="https://zh-v2.d2l.ai/">https://zh-v2.d2l.ai/</a></li>
 <li>课程论坛讨论：<a target="_blank" rel="noopener" href="https://discuss.d2l.ai/c/chinese-version/16">https://discuss.d2l.ai/c/chinese-version/16</a></li>
 <li>Pytorch论坛：<a target="_blank" rel="noopener" href="https://discuss.pytorch.org/">https://discuss.pytorch.org/</a></li>
-<li>b站视频合集：[<a target="_blank" rel="noopener" href="https://space.bilibili.com/1567748478/channel/seriesdetail?sid=358497](">https://space.bilibili.com/1567748478/channel/seriesdetail?sid=358497](</a></li>
+<li>b站视频合集：[<a target="_blank" rel="noopener" href="https://space.bilibili.com/1567748478/channel/seriesdetail?sid=358497">https://space.bilibili.com/1567748478/channel/seriesdetail?sid=358497</a>](</li>
 </ul>
-<h3 id="6-总结"><a href="#6-总结" class="headerlink" title="6. 总结"></a>6. 总结</h3><ul>
+<h3 id="6-总结">6. 总结</h3>
+<ul>
 <li>课程目标、内容和要求</li>
 <li>相关课程资源链接</li>
 </ul>

@@ -152,7 +152,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%B3%BB%E5%88%97"><span class="nav-number">1.</span> <span class="nav-text">系列</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Overview"><span class="nav-number">2.</span> <span class="nav-text">Overview</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Generally-Useful-Optimizations"><span class="nav-number">3.</span> <span class="nav-text">Generally Useful Optimizations</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Optimization-Blockers"><span class="nav-number">4.</span> <span class="nav-text">Optimization Blockers</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Exploiting-Instruction-Level-Parallelism"><span class="nav-number">5.</span> <span class="nav-text">Exploiting Instruction-Level Parallelism</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Benchmark-Example"><span class="nav-number">5.1.</span> <span class="nav-text">Benchmark Example</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Loop-Unrolling"><span class="nav-number">5.2.</span> <span class="nav-text">Loop Unrolling</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Programming-with-AVX2"><span class="nav-number">5.3.</span> <span class="nav-text">Programming with AVX2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#SIMD-Operations"><span class="nav-number">5.4.</span> <span class="nav-text">SIMD Operations</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link" href="#Dealing-with-Conditionals"><span class="nav-number">6.</span> <span class="nav-text">Dealing with Conditionals</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#What-About-Branches%EF%BC%9F"><span class="nav-number">6.1.</span> <span class="nav-text">What About Branches？</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">系列</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">Overview</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">3.</span> <span class="nav-text">Generally Useful Optimizations</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">4.</span> <span class="nav-text">Optimization Blockers</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">5.</span> <span class="nav-text">Exploiting Instruction-Level Parallelism</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Benchmark-Example"><span class="nav-number">5.1.</span> <span class="nav-text">Benchmark Example</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Loop-Unrolling"><span class="nav-number">5.2.</span> <span class="nav-text">Loop Unrolling</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Programming-with-AVX2"><span class="nav-number">5.3.</span> <span class="nav-text">Programming with AVX2</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#SIMD-Operations"><span class="nav-number">5.4.</span> <span class="nav-text">SIMD Operations</span></a></li></ol></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">6.</span> <span class="nav-text">Dealing with Conditionals</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#What-About-Branches%EF%BC%9F"><span class="nav-number">6.1.</span> <span class="nav-text">What About Branches？</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -167,7 +167,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -178,7 +178,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -286,48 +286,70 @@
 <ul>
 <li>23.07.06：初稿</li>
 </ul>
-<h1 id="系列"><a href="#系列" class="headerlink" title="系列"></a>系列</h1><ul>
-<li><a href="/2023/03/15/10-59-10/" title="csapp 笔记汇总">CSAPP - 笔记汇总</a></li>
-<li><a href="/2023/05/24/13-04-09/" title="CSAPP 笔记三 程序的机器级表示">第三章 - 程序的机器级表示</a></li>
-<li><a href="/2023/07/06/14-25-42/" title="CSAPP 笔记五 优化程序性能">第五章 - 优化程序性能</a></li>
-<li><a href="/2023/07/23/09-27-18/" title="CSAPP 笔记六 存储器层次结构">第六章 - 存储器层次结构</a>
+<h1>系列</h1>
+<ul>
+<li>
+<a href="/2023/03/15/10-59-10/" title="csapp 笔记汇总">CSAPP - 笔记汇总</a>
+</li>
+<li>
+<a href="/2023/05/24/13-04-09/" title="CSAPP 笔记三 程序的机器级表示">第三章 - 程序的机器级表示</a>
+</li>
+<li>
+<a href="/2023/07/06/14-25-42/" title="CSAPP 笔记五 优化程序性能">第五章 - 优化程序性能</a>
+</li>
+<li>
+<a href="/2023/07/23/09-27-18/" title="CSAPP 笔记六 存储器层次结构">第六章 - 存储器层次结构</a>
 </li>
 </ul>
-<h1 id="Overview"><a href="#Overview" class="headerlink" title="Overview"></a>Overview</h1><p>通过查看汇编代码，对没有优化的代码进行调整。</p>
-<h1 id="Generally-Useful-Optimizations"><a href="#Generally-Useful-Optimizations" class="headerlink" title="Generally Useful Optimizations"></a>Generally Useful Optimizations</h1><ul>
-<li><p>Code Motion：代码移动，把常用的结果存到循环外。优化等级1以上，编译器会自动完成这个工作。</p>
+<h1>Overview</h1>
+<p>通过查看汇编代码，对没有优化的代码进行调整。</p>
+<h1>Generally Useful Optimizations</h1>
+<ul>
+<li>
+<p>Code Motion：代码移动，把常用的结果存到循环外。优化等级1以上，编译器会自动完成这个工作。</p>
 </li>
-<li><p>Reduction in Strength：减少计算量，乘法换左移或加法。</p>
+<li>
+<p>Reduction in Strength：减少计算量，乘法换左移或加法。</p>
 </li>
-<li><p>Share Common Subexpressions：寻找公共表达式，减少计算量。</p>
+<li>
+<p>Share Common Subexpressions：寻找公共表达式，减少计算量。</p>
 </li>
 </ul>
-<h1 id="Optimization-Blockers"><a href="#Optimization-Blockers" class="headerlink" title="Optimization Blockers"></a>Optimization Blockers</h1><ul>
-<li><p>Procedure Calls：循环中进行相同结果的重复调用。</p>
+<h1>Optimization Blockers</h1>
+<ul>
+<li>
+<p>Procedure Calls：循环中进行相同结果的重复调用。</p>
 <blockquote>
 <p>编译器无法优化的原因：</p>
 <p>1.不知道是否在循环中修改了字符串；2. 文件单独编译，编译器不知道函数使用的是哪个文件中的函数，编译器事先假设函数是一个黑盒。</p>
 </blockquote>
 </li>
-<li><p>Memory Matters: 循环中重复读取内存。</p>
+<li>
+<p>Memory Matters: 循环中重复读取内存。</p>
 <blockquote>
 <p>无法优化的原因：</p>
 <p>编译器不确定C语言是否存在内存别名，之前的结果会不会影响下一次读取的内存值。所以每次都进行读取写入操作。</p>
 </blockquote>
 </li>
-<li><p>Memory Aliasing：引入局部变量防止内存重叠。</p>
+<li>
+<p>Memory Aliasing：引入局部变量防止内存重叠。</p>
 </li>
 </ul>
-<h1 id="Exploiting-Instruction-Level-Parallelism"><a href="#Exploiting-Instruction-Level-Parallelism" class="headerlink" title="Exploiting Instruction-Level Parallelism"></a>Exploiting Instruction-Level Parallelism</h1><p>采用指令级并行，适用于各种机器的通用优化方法</p>
-<h2 id="Benchmark-Example"><a href="#Benchmark-Example" class="headerlink" title="Benchmark Example"></a>Benchmark Example</h2><p>基准例子，使用一个抽象的数据结构。</p>
+<h1>Exploiting Instruction-Level Parallelism</h1>
+<p>采用指令级并行，适用于各种机器的通用优化方法</p>
+<h2 id="Benchmark-Example">Benchmark Example</h2>
+<p>基准例子，使用一个抽象的数据结构。</p>
 <img src="/2023/07/06/14-25-42/WX20230706-153904@2x.png" class>
 <p><strong>Basic Optimizations</strong></p>
 <ul>
-<li><p>计算数组长度移出循环</p>
+<li>
+<p>计算数组长度移出循环</p>
 </li>
-<li><p>移除边界检查，用新函数获取数组</p>
+<li>
+<p>移除边界检查，用新函数获取数组</p>
 </li>
-<li><p>引入局部变量</p>
+<li>
+<p>引入局部变量</p>
 </li>
 </ul>
 <img src="/2023/07/06/14-25-42/WX20230706-154041@2x.png" class>
@@ -336,17 +358,18 @@
 <p><code>优化的基本限制</code>: 程序限制了整数和浮点数的乘法必须顺序执行，所需要的周期为3和5。</p>
 <p><strong>Modern CPU Design</strong></p>
 <img src="/2023/07/06/14-25-42/WX20230706-163939@2x.png" class>
-<p> 1995年的CPU，了解流程。</p>
-<p> 超标量乱序执行：顺序指令分解重组，实现指令级并行。</p>
+<p>1995年的CPU，了解流程。</p>
+<p>超标量乱序执行：顺序指令分解重组，实现指令级并行。</p>
 <p>Superscalar Processor：超标量处理器</p>
 <p><strong>Pipelined Functional Units</strong></p>
 <img src="/2023/07/06/14-25-42/WX20230706-170033@2x.png" class>
 <p>指令流水线：<code>这里假设指令需要三个阶段完成</code></p>
-<h2 id="Loop-Unrolling"><a href="#Loop-Unrolling" class="headerlink" title="Loop Unrolling"></a>Loop Unrolling</h2><p><code>循环展开</code>: 循环中计算多个值，而不是计算一次。</p>
+<h2 id="Loop-Unrolling">Loop Unrolling</h2>
+<p><code>循环展开</code>: 循环中计算多个值，而不是计算一次。</p>
 <img src="/2023/07/06/14-25-42/WX20230707-094102@2x.png" class>
 <blockquote>
 <p>每次循环计算两个操作数</p>
-<p><code>limit</code>: n-1, 循环i跳出时满足 i + 1 &lt; (n - 1) + 1 = n; </p>
+<p><code>limit</code>: n-1, 循环i跳出时满足 i + 1 &lt; (n - 1) + 1 = n;</p>
 </blockquote>
 <img src="/2023/07/06/14-25-42/WX20230707-094654@2x.png" class>
 <blockquote>
@@ -365,13 +388,17 @@
 <img src="/2023/07/06/14-25-42/WX20230707-112901@2x.png" class>
 <p><strong>Unrolling &amp; Accumulating</strong></p>
 <p>以K为因子展开一个L长度的数组，CPE可以接近吞吐界限</p>
-<h2 id="Programming-with-AVX2"><a href="#Programming-with-AVX2" class="headerlink" title="Programming with AVX2"></a>Programming with AVX2</h2><p><strong>YMM Registers</strong></p>
+<h2 id="Programming-with-AVX2">Programming with AVX2</h2>
+<p><strong>YMM Registers</strong></p>
 <p>总共有16个32字节的寄存器 ，是%XMM的二倍。</p>
-<h2 id="SIMD-Operations"><a href="#SIMD-Operations" class="headerlink" title="SIMD Operations"></a>SIMD Operations</h2><img src="/2023/07/06/14-25-42/WX20230707-114005@2x.png" class>
+<h2 id="SIMD-Operations">SIMD Operations</h2>
+<img src="/2023/07/06/14-25-42/WX20230707-114005@2x.png" class>
 <p><code>Vector Instructions</code>矢量指令：并行执行八次单精度或四次双精度浮点操作</p>
 <p>矢量指令是为处理视频，声音，图形引入的</p>
 <p>gcc对矢量指令的优化是有限的</p>
-<h1 id="Dealing-with-Conditionals"><a href="#Dealing-with-Conditionals" class="headerlink" title="Dealing with Conditionals"></a>Dealing with Conditionals</h1><h2 id="What-About-Branches？"><a href="#What-About-Branches？" class="headerlink" title="What About Branches？"></a>What About Branches？</h2><p><strong>Branch Prediction</strong></p>
+<h1>Dealing with Conditionals</h1>
+<h2 id="What-About-Branches？">What About Branches？</h2>
+<p><strong>Branch Prediction</strong></p>
 <p>分支预测技术：先执行猜测的分支，然后再判断分支是否正确</p>
 <blockquote>
 <p>所有的分支预测结果都写在寄存器副本中，错误时会回退正确的寄存器结果</p>

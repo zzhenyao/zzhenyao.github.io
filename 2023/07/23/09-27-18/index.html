@@ -146,7 +146,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#%E7%B3%BB%E5%88%97"><span class="nav-number">1.</span> <span class="nav-text">系列</span></a></li><li class="nav-item nav-level-1"><a class="nav-link" href="#The-Memory-Hierarchy"><span class="nav-number">2.</span> <span class="nav-text">The Memory Hierarchy</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Storage-technologies-and-trends"><span class="nav-number">2.1.</span> <span class="nav-text">Storage technologies and trends</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Locality-of-reference"><span class="nav-number">2.2.</span> <span class="nav-text">Locality of reference</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Caching-in-the-Memory-Hierarchy"><span class="nav-number">2.3.</span> <span class="nav-text">Caching in the Memory Hierarchy</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">1.</span> <span class="nav-text">系列</span></a></li><li class="nav-item nav-level-1"><a class="nav-link"><span class="nav-number">2.</span> <span class="nav-text">The Memory Hierarchy</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Storage-technologies-and-trends"><span class="nav-number">2.1.</span> <span class="nav-text">Storage technologies and trends</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Locality-of-reference"><span class="nav-number">2.2.</span> <span class="nav-text">Locality of reference</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Caching-in-the-Memory-Hierarchy"><span class="nav-number">2.3.</span> <span class="nav-text">Caching in the Memory Hierarchy</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -161,7 +161,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -172,7 +172,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -280,35 +280,53 @@
 <ul>
 <li>23.07.23：初稿</li>
 </ul>
-<h1 id="系列"><a href="#系列" class="headerlink" title="系列"></a>系列</h1><ul>
-<li><a href="/2023/03/15/10-59-10/" title="csapp 笔记汇总">CSAPP - 笔记汇总</a></li>
-<li><a href="/2023/05/24/13-04-09/" title="CSAPP 笔记三 程序的机器级表示">第三章 - 程序的机器级表示</a></li>
-<li><a href="/2023/07/06/14-25-42/" title="CSAPP 笔记五 优化程序性能">第五章 - 优化程序性能</a></li>
-<li><a href="/2023/07/23/09-27-18/" title="CSAPP 笔记六 存储器层次结构">第六章 - 存储器层次结构</a>
+<h1>系列</h1>
+<ul>
+<li>
+<a href="/2023/03/15/10-59-10/" title="csapp 笔记汇总">CSAPP - 笔记汇总</a>
+</li>
+<li>
+<a href="/2023/05/24/13-04-09/" title="CSAPP 笔记三 程序的机器级表示">第三章 - 程序的机器级表示</a>
+</li>
+<li>
+<a href="/2023/07/06/14-25-42/" title="CSAPP 笔记五 优化程序性能">第五章 - 优化程序性能</a>
+</li>
+<li>
+<a href="/2023/07/23/09-27-18/" title="CSAPP 笔记六 存储器层次结构">第六章 - 存储器层次结构</a>
 </li>
 </ul>
-<h1 id="The-Memory-Hierarchy"><a href="#The-Memory-Hierarchy" class="headerlink" title="The Memory Hierarchy"></a>The Memory Hierarchy</h1><h2 id="Storage-technologies-and-trends"><a href="#Storage-technologies-and-trends" class="headerlink" title="Storage technologies and trends"></a>Storage technologies and trends</h2><p><strong>Random-Access Memory(RAM)</strong></p>
+<h1>The Memory Hierarchy</h1>
+<h2 id="Storage-technologies-and-trends">Storage technologies and trends</h2>
+<p><strong>Random-Access Memory(RAM)</strong></p>
 <p>根据存储单元实现方式区分为：</p>
 <p><strong>SRAM(Static)</strong></p>
 <ul>
-<li><p>4或6个晶体存储 1 bit， 成本很高</p>
+<li>
+<p>4或6个晶体存储 1 bit， 成本很高</p>
 </li>
-<li><p>访问速度比DRAM快</p>
+<li>
+<p>访问速度比DRAM快</p>
 </li>
-<li><p>不太需要EDC(error detection and correction)错误检测和纠正</p>
+<li>
+<p>不太需要EDC(error detection and correction)错误检测和纠正</p>
 </li>
-<li><p>组成cache</p>
+<li>
+<p>组成cache</p>
 </li>
 </ul>
 <p><strong>DRAM(Dynamic)</strong></p>
 <ul>
-<li><p>一个晶体存储 1 bit</p>
+<li>
+<p>一个晶体存储 1 bit</p>
 </li>
-<li><p>需要刷新 </p>
+<li>
+<p>需要刷新</p>
 </li>
-<li><p>需要EDC</p>
+<li>
+<p>需要EDC</p>
 </li>
-<li><p>组成主存储器，图形显卡的帧缓存(frame buffers)</p>
+<li>
+<p>组成主存储器，图形显卡的帧缓存(frame buffers)</p>
 </li>
 </ul>
 <p><strong>Nonvolatile Memories</strong></p>
@@ -328,14 +346,18 @@
 <p><strong>Solid State Disks(SSDs)</strong></p>
 <img src="/2023/07/23/09-27-18/QQ20230723-143913@2x.jpg" class>
 <ul>
-<li><p>没有机械部件，由闪存翻译层固件控制</p>
+<li>
+<p>没有机械部件，由闪存翻译层固件控制</p>
 </li>
-<li><p>以页为单位读写，写入时必须擦拭整个块</p>
+<li>
+<p>以页为单位读写，写入时必须擦拭整个块</p>
 </li>
 </ul>
-<h2 id="Locality-of-reference"><a href="#Locality-of-reference" class="headerlink" title="Locality of reference"></a>Locality of reference</h2><p>程序的局部性</p>
+<h2 id="Locality-of-reference">Locality of reference</h2>
+<p>程序的局部性</p>
 <p>程序需要良好的局部性，有利用于读写内存。</p>
-<h2 id="Caching-in-the-Memory-Hierarchy"><a href="#Caching-in-the-Memory-Hierarchy" class="headerlink" title="Caching in the Memory Hierarchy"></a>Caching in the Memory Hierarchy</h2><p>利用缓存和局部性原理构建了存储器层次结构。</p>
+<h2 id="Caching-in-the-Memory-Hierarchy">Caching in the Memory Hierarchy</h2>
+<p>利用缓存和局部性原理构建了存储器层次结构。</p>
 <img src="/2023/07/23/09-27-18/QQ20230723-144603@2x.jpg" class>
 <blockquote>
 <p>高层保存着从低层检索到的数据</p>

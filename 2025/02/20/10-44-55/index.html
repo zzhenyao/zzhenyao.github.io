@@ -157,7 +157,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">89</span>
+          <span class="site-state-item-count">91</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -168,7 +168,7 @@
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -267,30 +267,44 @@
             <div class="post-description">基于骨架的层次循环神经网络行为识别。CVPR2015</div>
 	<hr>
         <a href="/2025/02/20/14-13-19/" title="AQA,AR论文汇总">AQA论文汇总</a>
-<h2 id="论文"><a href="#论文" class="headerlink" title="论文"></a>论文</h2><h3 id="Introduction"><a href="#Introduction" class="headerlink" title="Introduction"></a>Introduction</h3><p>bidirectional recurrent neural networks (BRNNs).</p>
-<p>The TPs methods are generally restricted by the width of the time windows and can only utilize limited contextual information. </p>
+<h2 id="论文">论文</h2>
+<h3 id="Introduction">Introduction</h3>
+<p>bidirectional recurrent neural networks (BRNNs).</p>
+<p>The TPs methods are generally restricted by the width of the time windows and can only utilize limited contextual information.</p>
 <p>As for HMMs, it is very difficult to obtain the temporal aligned sequences and the corresponding emission distributions.</p>
-<h3 id="Related-Work"><a href="#Related-Work" class="headerlink" title="Related Work"></a>Related Work</h3><p>three categories of approaches representing temporal dynamics by local features, sequential state transitions and RNN.</p>
+<h3 id="Related-Work">Related Work</h3>
+<p>three categories of approaches representing temporal dynamics by local features, sequential state transitions and RNN.</p>
 <ul>
-<li>Approaches with local features:<br>within a certain time window or differential quantities, it cannot globally capture the temporal evolution of actions.</li>
-<li>Approaches with sequential state transitions:<br>very difficult task.</li>
+<li>Approaches with local features:
+within a certain time window or differential quantities, it cannot globally capture the temporal evolution of actions.</li>
+<li>Approaches with sequential state transitions:
+very difficult task.</li>
 <li>Approaches with RNN:</li>
 </ul>
-<h3 id="Our-Model"><a href="#Our-Model" class="headerlink" title="Our Model"></a>Our Model</h3><h4 id="Review-of-RNN-and-LSTM"><a href="#Review-of-RNN-and-LSTM" class="headerlink" title="Review of RNN and LSTM"></a>Review of RNN and LSTM</h4><p><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/32085405">知乎-人人都能看懂的LSTM</a></p>
+<h3 id="Our-Model">Our Model</h3>
+<h4 id="Review-of-RNN-and-LSTM">Review of RNN and LSTM</h4>
+<p><a target="_blank" rel="noopener" href="https://zhuanlan.zhihu.com/p/32085405">知乎-人人都能看懂的LSTM</a></p>
 <p><a target="_blank" rel="noopener" href="https://colah.github.io/posts/2015-08-Understanding-LSTMs/">理解 LSTM 网络</a></p>
-<h4 id="Hierarchical-RNN-for-Skeleton-Based-Action-Recognition"><a href="#Hierarchical-RNN-for-Skeleton-Based-Action-Recognition" class="headerlink" title="Hierarchical RNN for Skeleton Based Action Recognition"></a>Hierarchical RNN for Skeleton Based Action Recognition</h4><p><img src="/2025/02/20/10-44-55/image-20250220182141383.png" alt="image-20250220182141383"></p>
+<h4 id="Hierarchical-RNN-for-Skeleton-Based-Action-Recognition">Hierarchical RNN for Skeleton Based Action Recognition</h4>
+<p><img src="/2025/02/20/10-44-55/image-20250220182141383.png" alt="image-20250220182141383"></p>
 <p>Generally, the number of weights in a LSTM block is several times more than that in a tanh neuron. It is very easy to overfit the network with limited training sequences.</p>
 <blockquote>
 <p>只用一层lstm，减少过拟合。</p>
 </blockquote>
-<h4 id="Training"><a href="#Training" class="headerlink" title="Training"></a>Training</h4><p>⊕ = concatenation，串联<br>用所有帧的输出特征加起来作为序列特征。</p>
-<h4 id="Five-Comparative-Architectures"><a href="#Five-Comparative-Architectures" class="headerlink" title="Five Comparative Architectures"></a>Five Comparative Architectures</h4><p>消融实验</p>
-<h3 id="Experiments"><a href="#Experiments" class="headerlink" title="Experiments"></a>Experiments</h3><p>数据归一化：原点坐标为髋中心。</p>
+<h4 id="Training">Training</h4>
+<p>⊕ = concatenation，串联
+用所有帧的输出特征加起来作为序列特征。</p>
+<h4 id="Five-Comparative-Architectures">Five Comparative Architectures</h4>
+<p>消融实验</p>
+<h3 id="Experiments">Experiments</h3>
+<p>数据归一化：原点坐标为髋中心。</p>
 <blockquote>
 <p>数据预处理，对骨架数据进行增加信噪比？</p>
 </blockquote>
 <p>采用间隔采样，骨架数据较平滑。</p>
-<h4 id="Discussion"><a href="#Discussion" class="headerlink" title="Discussion"></a>Discussion</h4><p>we adopt the strategies like adding the input noise, weight noise and early stopping [7, 8].<br>dropout strategy [39] does not work here.</p>
+<h4 id="Discussion">Discussion</h4>
+<p>we adopt the strategies like adding the input noise, weight noise and early stopping [7, 8].
+dropout strategy [39] does not work here.</p>
 <blockquote>
 <p>dropout在lstm长序列中不起作用。</p>
 </blockquote>
