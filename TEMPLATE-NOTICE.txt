@@ -1,0 +1,30 @@
+Template sources
+
+This local academic homepage adapts the layout, CSS, and JavaScript from
+the local Homepage-Qianqian checkout, which identifies Jon Barron's
+academic website as its original template.
+
+Qianqian Wang: https://qianqianwang68.github.io/
+Jon Barron: https://jonbarron.info/
+
+No standalone LICENSE, LICENCE, or COPYING file was found in either local
+reference checkout when this draft was prepared.
+
+Homepage-Qianqian README:
+"This source code is adapted from Jon Barron's public academic website:
+https://jonbarron.info/."
+
+Homepage-JonBarron README:
+"This is the source code to Jon Barron's public academic website:
+https://jonbarron.info/. Feel free to clone this code for your own personal use."
+
+These notices do not assert an additional license or permission from
+Qianqian Wang. Her personal photographs, publication assets, favicon,
+and biographical information are not included in this draft.
+
+H-SynerFlow citation and email source:
+/code/Mygithub/H-SynerFlow/README.md
+
+The research-interest wording is a draft based on the directions supplied
+for this homepage. Portrait, paper preview, position, education, CV,
+Google Scholar, and code URL remain to be supplied or confirmed.

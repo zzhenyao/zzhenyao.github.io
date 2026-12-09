@@ -1,0 +1,140 @@
+<!DOCTYPE HTML>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <title>姚少武</title>
+  <meta name="author" content="Shaowu Yao">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="theme.js?v=3"></script>
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=9">
+  <script src="homepage.js?v=2" defer></script>
+</head>
+
+<body>
+  <table style="width:100%;max-width:1200px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+    <tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+          <section class="intro">
+            <div class="intro-content">
+              <div class="page-controls">
+                <a href="index.html" lang="en" hreflang="en">[English Version]</a>
+                <button type="button" class="theme-switcher" aria-label="切换到浅色主题"
+                        data-label-dark="切换到深色主题" data-label-light="切换到浅色主题">
+                  <svg class="theme-moon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M21 12.8A9 9 0 0 1 11.2 3 9 9 0 1 0 21 12.8Z"/>
+                  </svg>
+                  <svg class="theme-sun" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4.5"/>
+                    <path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M19 5l-2 2M7 17l-2 2"
+                          fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </button>
+              </div>
+              <header class="intro-heading">
+                <h1>姚少武</h1>
+              </header>
+              <p>我是华侨大学的硕士研究生。我的研究方向是视频理解，目前主要研究动作质量评估。我也关注如何学习能够刻画动作与事件时空变化的视频表征。</p>
+              <p>我正在寻找 2027 年秋季入学的博士机会，欢迎与我联系。</p>
+
+              <p class="intro-links">
+                <a href="mailto:yaozhen625@gmail.com">邮箱</a> &nbsp;/&nbsp;
+                <!-- 简历链接待确认后添加。 -->
+                <a href="https://scholar.google.com/citations?user=sXgc_ycAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
+                <a href="https://github.com/zzhenyao">GitHub</a> &nbsp;/&nbsp;
+                <a href="https://zzhenyao.github.io/blog/">博客</a>
+              </p>
+            </div>
+
+            <div class="intro-sidebar" hidden>
+              <div class="intro-photo"></div>
+            </div>
+          </section>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+            <tbody>
+              <tr>
+                <td class="research-heading-cell" style="padding:20px;width:100%;vertical-align:middle">
+                  <h2 class="section-heading">研究成果</h2>
+                  <!-- 需要区分精选论文与全部论文时移除 hidden。 -->
+                  <span hidden>
+                    &nbsp;(<button type="button" class="pub-toggle" id="select0" aria-pressed="false" onclick="showPubs(0)">精选</button> /
+                    <button type="button" class="pub-toggle" id="select1" aria-pressed="false" onclick="showPubs(1)">全部</button>)
+                  </span>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- 论文引用与联系方式来自本地 H-SynerFlow README。 -->
+          <div id="pubs_selected" class="hidden">
+            <table style="width:100%;table-layout:fixed;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+              <tbody>
+                <tr>
+                  <td style="padding:20px;width:35%;box-sizing:border-box;vertical-align:middle">
+                    <a class="paper-figure" href="images/homepage/H-SynerFlow.png">
+                      <img class="paper-static-preview" src="images/homepage/H-SynerFlow.png" alt="H-SynerFlow 模型框架图" width="2231" height="1240">
+                    </a>
+                  </td>
+                  <td style="padding:20px;vertical-align:middle">
+                    <a href="https://doi.org/10.1109/TCSVT.2026.3749931">
+                      <papertitle>H-SynerFlow: Learning Synergetic Spatio-Temporal Flows via Hypergraph Structures for Action Quality Assessment</papertitle>
+                    </a>
+                    <br>
+                    <span class="paper-authors"><strong>Shaowu Yao</strong>, Qing Lei, Hongbo Zhang, Jixiang Du, Jin Gou, Shangce Gao</span>
+                    <br>
+                    <em>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</em>, 2026
+                    <br>
+                    <a href="https://github.com/zzhenyao/H-SynerFlow">code</a> /
+                    <a href="https://mp.weixin.qq.com/s/8ZowsJ_FGC3xRM6q-wCImQ" lang="zh-CN" hreflang="zh-CN">中文解读</a> /
+                    <a href="data/h-synerflow.bib">BibTeX</a>
+                    <p></p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div id="pubs_by_date">
+            <table style="width:100%;table-layout:fixed;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+              <tbody>
+                <tr>
+                  <td style="padding:20px;width:35%;box-sizing:border-box;vertical-align:middle">
+                    <a class="paper-figure" href="images/homepage/H-SynerFlow.png">
+                      <img class="paper-static-preview" src="images/homepage/H-SynerFlow.png" alt="H-SynerFlow 模型框架图" width="2231" height="1240">
+                    </a>
+                  </td>
+                  <td style="padding:20px;vertical-align:middle">
+                    <a href="https://doi.org/10.1109/TCSVT.2026.3749931">
+                      <papertitle>H-SynerFlow: Learning Synergetic Spatio-Temporal Flows via Hypergraph Structures for Action Quality Assessment</papertitle>
+                    </a>
+                    <br>
+                    <span class="paper-authors"><strong>Shaowu Yao</strong>, Qing Lei, Hongbo Zhang, Jixiang Du, Jin Gou, Shangce Gao</span>
+                    <br>
+                    <em>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</em>, 2026
+                    <br>
+                    <a href="https://github.com/zzhenyao/H-SynerFlow">code</a> /
+                    <a href="https://mp.weixin.qq.com/s/8ZowsJ_FGC3xRM6q-wCImQ" lang="zh-CN" hreflang="zh-CN">中文解读</a> /
+                    <a href="data/h-synerflow.bib">BibTeX</a>
+                    <p></p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <section style="padding:20px;">
+            <h2 class="section-heading">荣誉与获奖</h2>
+            <ul>
+              <li>国家一等奖（前 0.77%），“华为杯”中国研究生数学建模竞赛，2026 年。</li>
+            </ul>
+          </section>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+  <footer class="site-footer" lang="en">
+    Thank <a href="https://jonbarron.info/">Jon Barron</a> for sharing his website's
+    <a href="https://github.com/jonbarron/website">source code</a>.
+  </footer>
+</body>
+</html>

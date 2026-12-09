@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="400" viewBox="0 0 320 400">
+  <style>
+    rect { fill: #f3f3f3; }
+    text { fill: #777; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #2d303d; }
+      text { fill: #b0b3c0; }
+    }
+  </style>
+  <rect width="320" height="400"/>
+  <text x="160" y="194" text-anchor="middle" font-family="Verdana, Helvetica, sans-serif" font-size="22">Photo</text>
+  <text x="160" y="224" text-anchor="middle" font-family="Verdana, Helvetica, sans-serif" font-size="15">to be added</text>
+</svg>
